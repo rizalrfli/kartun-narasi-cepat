@@ -1,0 +1,17 @@
+CARA PAKAI (Windows)
+
+1. Klik dua kali 1_BUAT_VO.bat
+   - Tempel API key Gemini saat diminta (klik kanan untuk menempel). Cukup sekali.
+     Belum punya key: buka aistudio.google.com/apikey, lalu klik Create API key.
+   - Ketik nomor suara.
+2. Halaman 2_ANIMASI.html terbuka sendiri di browser (pakai Chrome atau Edge).
+   - Klik Putar untuk mengecek suara dan gerak.
+   - Klik Render MP4. Videonya masuk ke folder Download.
+
+PENTING
+- Setiap kali dijalankan, Gemini membawakan naskah sedikit berbeda. Kurang cocok? Jalankan lagi.
+- Ganti suara: jalankan lagi, lalu jawab n saat ditanya suara terakhir.
+- API key disimpan terenkripsi di kunci_terenkripsi.txt dan hanya bisa dibuka akun Windows ini.
+  Jangan kirim key ke siapa pun, termasuk lewat chat.
+- Jangan ubah naskah.txt sendiri: setiap adegan terikat ke kata di naskah.
+- Tab harus tetap terbuka dan terlihat selama render.

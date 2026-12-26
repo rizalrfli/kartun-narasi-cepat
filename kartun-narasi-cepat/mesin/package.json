@@ -1,0 +1,2 @@
+{ "name": "kartun-narasi", "private": true, "type": "module", "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.188.0", "mp4-muxer": "5.2.2", "esbuild": "0.28.2", "@fontsource/archivo-black": "^5.0.0", "@fontsource/patrick-hand": "^5.0.0" } }
